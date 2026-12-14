@@ -17,3 +17,7 @@ This is a historical project snapshot. No active maintenance, production readine
 ## License and attribution
 
 See [LICENSE](LICENSE) and the original source notices. Existing upstream copyrights and attribution are retained.
+
+## Maintenance / 维护说明
+
+此仓库保留历史版本，不代表上游当前发布。See [contribution notes](CONTRIBUTING.md) and [security reporting](SECURITY.md).
